@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: ghcr.io/rohitison/devops-interview-app:1.0.0
+          image: myapptest:1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
