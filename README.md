@@ -269,3 +269,10 @@ A SemVer tag triggers the release workflow, which builds and publishes the versi
 GitOps/Argo CD was intentionally not included. It was not required for the exercise, so the implementation remains focused on Kubernetes, IaC, CI/CD and automated releases.
 
 Without GitOps, publishing a new image does not automatically update an existing Kubernetes Deployment. The Kubernetes manifest therefore references an explicit image version.
+
+### NewChange
+
+##testing
+```
+docker ps
+```
