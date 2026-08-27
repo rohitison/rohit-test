@@ -272,7 +272,7 @@ Without GitOps, publishing a new image does not automatically update an existing
 
 ### NewChange
 
-##testing
+docker command shows running container
 ```
 docker ps
 ```
